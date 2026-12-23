@@ -1,0 +1,7 @@
+# the same bytes on every system
+* text=auto eol=lf
+*.jpg binary
+*.hdr binary
+*.glb binary
+*.wav binary
+*.ttf binary

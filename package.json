@@ -1,0 +1,18 @@
+{
+  "name": "roblox-klien-animation",
+  "version": "1.3.0",
+  "description": "A Claude skill that makes vertical story Shorts with blocky people and their dogs in detailed sets, written as three.js code and rendered on your own computer. Not affiliated with Roblox.",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node tools/check-setup.mjs",
+    "new": "node tools/new-film.mjs",
+    "preview": "node tools/preview.mjs",
+    "stills": "node tools/stills.mjs",
+    "check-film": "node tools/check-film.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.0.0"
+  }
+}
